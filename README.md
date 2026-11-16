@@ -44,7 +44,7 @@
 | 🏡 **[Real Estate](https://github.com/qwexhausted21/real-estate-landing)** | Сайт агентства недвижимости с интерактивным калькулятором ипотеки (кастомные Range Sliders и сложная математика). | `HTML`, `CSS`, `JS` |
 | 🍕 **[tg-bot](https://github.com/qwexhausted21/tg-bot)** | Бот для сбора заявок (имя, телефон, комментарий). Сохраняет данные в БД и уведомляет админа. | `Aiogram 3`, `SQLite` |
 | ☕ **[coffee-land](https://github.com/qwexhausted21/coffee-land)** | Адаптивный лендинг для кофейни с чистым кодом и современным дизайном. | `HTML`, `CSS` |
-
+| 🧿 **[PortFolioForge](https://github.com/qwexhausted21/PortfolioForge)** | Desktop-инструмент для публикации проектов на GitHub с Web-интерфейсом. | `Python`, `JavaScript`, `Shell`, `HTML`, `CSS` |
 ---
 
 ### 📈 Немного статистики
