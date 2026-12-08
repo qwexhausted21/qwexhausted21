@@ -1,6 +1,6 @@
 # qwexhausted — Python / Fullstack Developer
 
-Разрабатываю Telegram-ботов, веб-приложения и инструменты автоматизации.
+Разрабатываю Telegram-ботов, веб-приложения, self-hosted сервисы и инструменты автоматизации.
 
 [Telegram](https://t.me/qwexhausted21) · [Kwork](https://kwork.ru/user/qwexhausted)
 
@@ -18,6 +18,7 @@
 
 | Проект | Назначение |
 |---|---|
+| [QWCloud](https://github.com/qwexhausted21/QWCloud) | Персональное self-hosted файловое облако для Linux и ARM64: адаптивный файловый менеджер, загрузка с прогрессом, поиск, массовые операции и мониторинг диска. FastAPI, React, TypeScript, SQLite. [v0.1.0](https://github.com/qwexhausted21/QWCloud/releases/tag/v0.1.0) · MIT |
 | [PortfolioForge](https://github.com/qwexhausted21/PortfolioForge) | Десктопный инструмент публикации проектов на GitHub и подготовки README |
 | [QWDownloads](https://github.com/qwexhausted21/QWDownloads) | Автоматическая сортировка скачанных файлов |
 
@@ -28,7 +29,7 @@
 ## Технологии
 
 **Backend:** Python, FastAPI, Flask, Aiogram, SQLite, REST API, WebSocket  
-**Frontend:** HTML, CSS, JavaScript, React, TypeScript  
+**Frontend:** HTML, CSS, JavaScript, React, TypeScript, Vite  
 **Desktop:** PyWebView, Tauri, Rust  
 **Инструменты:** Git, Linux
 
